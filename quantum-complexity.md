@@ -24,6 +24,7 @@ The lecture notes will be posted in parts as they are completed:
   - [Chapter 12: Quantum interactive proof systems]({{ '/quantum-complexity-chapter-12.pdf' | relative_url }})
   - [Chapter 13: Analyzing quantum interactions]({{ '/quantum-complexity-chapter-13.pdf' | relative_url }})
   - [Chapter 14: Perfect completeness and parallelization]({{ '/quantum-complexity-chapter-14.pdf' | relative_url }})
+  - [Chapter 15: Error reduction for three-message interactions]({{ '/quantum-complexity-chapter-15.pdf' | relative_url }})
 
 ## Problem sets
 
