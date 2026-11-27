@@ -5,7 +5,7 @@ subtitle: QIC 890 (Fall 2026)
 permalink: /quantum-complexity-theory/
 ---
 
-This is the course webpage for QIC 890 – Quantum Complexity Theory, currently being taught at the Institute for Quantum Computing at the University of Waterloo. Course materials will be posted here as they are made available.
+This is the course webpage for QIC 890 – Quantum Complexity Theory, currently being taught at the Institute for Quantum Computing at the University of Waterloo.
 
 ## General information
 
@@ -15,16 +15,10 @@ The official university outline for this course is available [here](https://outl
 
 ## Course notes
 
-The lecture notes will be posted in parts as they are completed:
-
 - [Part I: Classical complexity primer]({{ '/quantum-complexity-part-1.pdf' | relative_url }})
 - [Part II: Quantum polynomial time]({{ '/quantum-complexity-part-2.pdf' | relative_url }})
 - [Part III: Quantum witnesses]({{ '/quantum-complexity-part-3.pdf' | relative_url }})
-- Part IV: Quantum interactive proofs
-  - [Chapter 12: Quantum interactive proof systems]({{ '/quantum-complexity-chapter-12.pdf' | relative_url }})
-  - [Chapter 13: Analyzing quantum interactions]({{ '/quantum-complexity-chapter-13.pdf' | relative_url }})
-  - [Chapter 14: Perfect completeness and parallelization]({{ '/quantum-complexity-chapter-14.pdf' | relative_url }})
-  - [Chapter 15: Error reduction for three-message interactions]({{ '/quantum-complexity-chapter-15.pdf' | relative_url }})
+- [Part IV: Quantum interactive proofs]({{ '/quantum-complexity-part-4.pdf' | relative_url }})
 
 ## Problem sets
 
