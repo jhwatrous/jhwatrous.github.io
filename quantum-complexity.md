@@ -5,13 +5,7 @@ subtitle: QIC 890 (Fall 2026)
 permalink: /quantum-complexity-theory/
 ---
 
-This is the course webpage for QIC 890 – Quantum Complexity Theory, currently being taught at the Institute for Quantum Computing at the University of Waterloo.
-
-## General information
-
-Lectures are MW 13:00–14:20 in QNC 1201.
-
-The official university outline for this course is available [here](https://outline.uwaterloo.ca/viewer/view/nbvh7f).
+This is the course webpage for QIC 890 – Quantum Complexity Theory, taught at the Institute for Quantum Computing at the University of Waterloo in Fall 2026.
 
 ## Course notes
 
@@ -26,11 +20,9 @@ Please see the [guidelines for problem sets]({{ '/QCT-guidelines.pdf' | relative
 
 - [Problem set 1]({{ '/QCT-problem-set-1.pdf' | relative_url }}) and [solutions]({{ '/QCT-solution-set-1.pdf' | relative_url }})
 - [Problem set 2]({{ '/QCT-problem-set-2.pdf' | relative_url }}) and [solutions]({{ '/QCT-solution-set-2.pdf' | relative_url }})
-- [Problem set 3]({{ '/QCT-problem-set-3.pdf' | relative_url }}) (due Monday, December 7)
+- [Problem set 3]({{ '/QCT-problem-set-3.pdf' | relative_url }}) and [solutions]({{ '/QCT-solution-set-3.pdf' | relative_url }})
 
 ## Course project
 
 - See the [course project handout]({{ '/QCT-project.pdf' | relative_url }}) for information on the course project along with topic suggestions.
 - A LaTeX [project template]({{ '/QCT-project-template.tex' | relative_url }}){: download="QCT-project-template.tex"} is available for convenience (or use your own style if you prefer).
-- The project due date is extended to Monday, December 14.
-
